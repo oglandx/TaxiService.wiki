@@ -1,1 +1,6 @@
-Welcome to the TaxiService wiki!
+# Служба заказа такси
+
+Являет собой интернет-сервис для заказа такси и отслеживания поездки.
+
+1. [Описание ролей](https://github.com/oglandx/TaxiService/wiki/Описание-ролей)
+2. [Описание бизнес-процессов](https://github.com/oglandx/TaxiService/wiki/Описание-бизнес-процессов)
