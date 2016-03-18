@@ -4,3 +4,5 @@
 
 1. [Описание ролей](https://github.com/oglandx/TaxiService/wiki/Описание-ролей)
 2. [Описание бизнес-процессов](https://github.com/oglandx/TaxiService/wiki/Описание-бизнес-процессов)
+3. [Диаграмма вариантов использования](https://github.com/oglandx/TaxiService/wiki/3.-Диаграмма-вариантов-использования)
+4. [Описание вариантов использования](https://github.com/oglandx/TaxiService/wiki/4.-Описание-вариантов-использования)
